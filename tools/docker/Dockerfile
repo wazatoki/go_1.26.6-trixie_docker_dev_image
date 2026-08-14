@@ -26,8 +26,6 @@ RUN apt-get update && apt-get install -y \
     tk-dev \
     libffi-dev \
     liblzma-dev \
-    python3-openssl \
-	python3-venv \
     task-japanese \
     locales-all\
     && rm -rf /var/lib/apt/lists/*
